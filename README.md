@@ -598,6 +598,9 @@ Nginx
 | **HealthMate** | *Infosmite* | Intuitive healthcare management system to assist users in keeping track of their health, symptoms, mental health resources, consultations with doctors | [Live ↗](healthmate-five.vercel.app) · [GitHub ↗](https://github.com/Raj-max-pixal/Healthmate) |
 | **Rebound** | [*csc-back-to-school*](https://csc-back-to-school.devpost.com/) | Bounce back from digital distraction with Rebound! A cross-platform digital wellbeing app designed to help you track habits, minimize screen fatigue, and restore focus effortlessly. 🎯✨ | [Live ↗](https://rebound-max.vercel.app/) · [GitHub ↗](https://github.com/Raj-max-pixal/Rebound) |
 | **FirewatchAi** | [*Nasa*](https://www.spaceappschallenge.org/) |Geospatial fire intelligence platform harmonizing NASA MODIS and VIIRS satellite hotspots onto a unified UTC grid with real-time anomaly alerts. | [Live ↗](https://firewatch-ai-yud3.onrender.com/) · [GitHub ↗](https://github.com/Raj-max-pixal/firewatch-ai-nasa) |
+| **PromiseOS** | [*Nvidia x Nebius*](https://nebius.com/events/nebius-nvidia-ai-builders-hackathon) |Local-first AI that extracts commitments from unstructured text with human approval—built with NVIDIA Nemotron & Nebius Token Factory. | [Live ↗](https://promiseosnebius.vercel.app/) · [GitHub ↗](https://github.com/Raj-max-pixal/PromiseOs) |
+| **Greyveyard** | [*BuildX Code-A-Nova*](https://code-a-nova.online/hackathon) |Developer recovery workspace to rediscover abandoned repos, analyze blockers, and ship your comeback arc. | [Live ↗](https://project-graveyard-xi.vercel.app/) · [GitHub ↗](https://github.com/Raj-max-pixal/Grayveyard) |
+
 
 <br>
 
