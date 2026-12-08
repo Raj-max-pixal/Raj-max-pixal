@@ -597,6 +597,7 @@ Nginx
 | **Farmer App** | *SIH-2026* | A digital solution designed to make useful technology more accessible to farmers. | [Live ↗](https://farmer-app-one.vercel.app/) · [GitHub ↗](https://github.com/Raj-max-pixal/Farmer-App) |
 | **HealthMate** | *Infosmite* | Intuitive healthcare management system to assist users in keeping track of their health, symptoms, mental health resources, consultations with doctors | [Live ↗](healthmate-five.vercel.app) · [GitHub ↗](https://github.com/Raj-max-pixal/Healthmate) |
 | **Rebound** | [*csc-back-to-school*](https://csc-back-to-school.devpost.com/) | Bounce back from digital distraction with Rebound! A cross-platform digital wellbeing app designed to help you track habits, minimize screen fatigue, and restore focus effortlessly. 🎯✨ | [Live ↗](https://rebound-max.vercel.app/) · [GitHub ↗](https://github.com/Raj-max-pixal/Rebound) |
+| **FirewatchAi** | [*Nasa*](https://www.spaceappschallenge.org/) |Geospatial fire intelligence platform harmonizing NASA MODIS and VIIRS satellite hotspots onto a unified UTC grid with real-time anomaly alerts. | [Live ↗](https://firewatch-ai-yud3.onrender.com/) · [GitHub ↗](https://github.com/Raj-max-pixal/firewatch-ai-nasa) |
 
 <br>
 
