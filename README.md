@@ -600,6 +600,8 @@ Nginx
 | **FirewatchAi** | [*Nasa*](https://www.spaceappschallenge.org/) |Geospatial fire intelligence platform harmonizing NASA MODIS and VIIRS satellite hotspots onto a unified UTC grid with real-time anomaly alerts. | [Live ↗](https://firewatch-ai-yud3.onrender.com/) · [GitHub ↗](https://github.com/Raj-max-pixal/firewatch-ai-nasa) |
 | **PromiseOS** | [*Nvidia x Nebius*](https://nebius.com/events/nebius-nvidia-ai-builders-hackathon) |Local-first AI that extracts commitments from unstructured text with human approval—built with NVIDIA Nemotron & Nebius Token Factory. | [Live ↗](https://promiseosnebius.vercel.app/) · [GitHub ↗](https://github.com/Raj-max-pixal/PromiseOs) |
 | **Greyveyard** | [*BuildX Code-A-Nova*](https://code-a-nova.online/hackathon) |Developer recovery workspace to rediscover abandoned repos, analyze blockers, and ship your comeback arc. | [Live ↗](https://project-graveyard-xi.vercel.app/) · [GitHub ↗](https://github.com/Raj-max-pixal/Grayveyard) |
+| **SaarthiVoice** | [*GNAI*](https://www.gnani.ai/internship) |Real-time multilingual AI voice assistant supporting Hinglish/Tanglish via Gnani AI's Prisma (STT), Evon (LLM), and Timbre (TTS). | [Live ↗](https://saarthi-voice-max.vercel.app/) · [GitHub ↗](https://github.com/Raj-max-pixal/Saarthi-Voice) |
+
 
 
 <br>
